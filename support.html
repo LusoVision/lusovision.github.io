@@ -1,0 +1,210 @@
+<!doctype html>
+<!-- Support page for LusoVision (App Store / Google Play "Support URL"). Online: https://lusovision.github.io/support.html (source: lusovision-apps web/www/support.html). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LusoVision Support</title>
+<meta name="description" content="LusoVision support: help, frequently asked questions and contact – Hilfe und Kontakt – Ajuda e contacto">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --text: #1a1d24; --muted: #5b6270;
+    --line: #e2e5ea; --accent: #b4232f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #080b12; --card: #111622; --text: #e8eaef; --muted: #9aa2b1;
+      --line: #232a38; --accent: #ff5a66;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #080b12; --card: #111622; --text: #e8eaef; --muted: #9aa2b1;
+    --line: #232a38; --accent: #ff5a66;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { margin-bottom: 24px; }
+  h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0; }
+  nav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+  nav a {
+    padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--text); text-decoration: none; background: var(--card);
+  }
+  nav a:hover, nav a:focus-visible { border-color: var(--accent); }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 8px 24px 20px; margin-bottom: 24px;
+  }
+  h2 { font-size: 1.35rem; margin: 20px 0 8px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 4px; }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .contact { font-size: 1.1rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>LusoVision Support</h1>
+  <p class="sub">Help and contact · Hilfe und Kontakt · Ajuda e contacto</p>
+  <nav>
+    <a href="#en" hreflang="en">English</a>
+    <a href="#de" hreflang="de">Deutsch</a>
+    <a href="#pt" hreflang="pt">Português</a>
+    <a href="datenschutz.html">Privacy policy</a>
+  </nav>
+</header>
+
+<section id="en" lang="en">
+  <h2>English</h2>
+  <p>LusoVision is a media center for your own media: your files, network folders, media servers (Plex,
+    Jellyfin, Emby), internet radio and IPTV services in the Xtream Codes format. The app contains no channels,
+    movies or series of its own: you add sources you already have.</p>
+  <h3>Signing in</h3>
+  <ul>
+    <li>Open LusoVision and enter your service's server address, user name and password, then tap "Sign in".</li>
+    <li>You get these details from your IPTV service. We cannot create accounts or look up access details for you.</li>
+  </ul>
+  <h3>Adding your own media</h3>
+  <ul>
+    <li>Open the library and tap "Add media".</li>
+    <li><strong>Files:</strong> choose files or a folder on the device or a USB stick.</li>
+    <li><strong>Network folder (SMB) or WebDAV:</strong> enter the address of your computer or NAS, and the
+      user name and password if it asks for one. Allow local network access when the device asks.</li>
+    <li><strong>Jellyfin or Emby:</strong> enter your server address and your login.</li>
+    <li><strong>Plex:</strong> the app shows a code; enter it at plex.tv/link and choose your server.</li>
+    <li><strong>Radio:</strong> search stations by name, country or genre; it keeps playing when you leave the app.</li>
+  </ul>
+
+  <h3>Kids profiles and iCloud</h3>
+  <p>Under Settings you can create kids profiles with allowed categories and a daily time limit. On iPhone,
+    iPad and Apple TV, favourites, "Continue watching" and radio favourites can sync through iCloud (switch it
+    on or off under Settings &gt; Playback &amp; language).</p>
+
+  <h3>Quick codes</h3>
+  <ul>
+    <li>Under Settings &gt; Playlists you can save a 4-digit quick code for a playlist you have added.</li>
+    <li>On the sign-in screen, "Code" then opens that saved playlist again. Quick codes stay on your device only.</li>
+  </ul>
+  <h3>Common questions</h3>
+  <ul>
+    <li><strong>A channel does not play:</strong> check your internet connection and whether the channel works
+      with your service elsewhere; some services allow only one stream at a time.</li>
+    <li><strong>The TV guide is empty:</strong> the guide comes from your service. Settings &gt; TV guide lets you
+      refresh it or enter your own XMLTV address.</li>
+    <li><strong>Parental PIN:</strong> the default PIN is 1234; change it under Settings &gt; Parental lock.</li>
+  </ul>
+  <h3>Privacy</h3>
+  <p><a href="datenschutz.html">Privacy policy</a></p>
+
+  <h3>Contact</h3>
+  <p class="contact">Email: <a href="mailto:contact@phaev.com">contact@phaev.com</a></p>
+  <p>Please tell us your device (for example iPhone, Apple TV, Mac) and the app version (Settings &gt; About).
+    We usually answer within a few working days.</p>
+</section>
+
+<section id="de" lang="de">
+  <h2>Deutsch</h2>
+  <p>LusoVision ist ein Mediencenter für deine eigenen Medien: deine Dateien, Netzwerkordner, Medienserver (Plex,
+    Jellyfin, Emby), Internetradio und IPTV-Dienste im Xtream-Codes-Format. Die App enthält selbst keine Sender,
+    Filme oder Serien: Du fügst Quellen hinzu, die du bereits hast.</p>
+  <h3>Anmelden</h3>
+  <ul>
+    <li>LusoVision öffnen, Server-Adresse, Benutzername und Passwort deines Dienstes eingeben und „Anmelden“ tippen.</li>
+    <li>Diese Daten bekommst du von deinem IPTV-Dienst. Wir können keine Konten anlegen oder Zugangsdaten nachschlagen.</li>
+  </ul>
+  <h3>Eigene Medien hinzufügen</h3>
+  <ul>
+    <li>Die Bibliothek öffnen und „Medien hinzufügen“ tippen.</li>
+    <li><strong>Dateien:</strong> Dateien oder einen Ordner auf dem Gerät oder einem USB-Stick wählen.</li>
+    <li><strong>Netzwerkordner (SMB) oder WebDAV:</strong> die Adresse deines Computers oder NAS eingeben,
+      dazu Benutzername und Passwort, falls verlangt. Den Zugriff aufs lokale Netzwerk erlauben, wenn das
+      Gerät fragt.</li>
+    <li><strong>Jellyfin oder Emby:</strong> Server-Adresse und deine Anmeldedaten eingeben.</li>
+    <li><strong>Plex:</strong> Die App zeigt einen Code; ihn auf plex.tv/link eingeben und deinen Server wählen.</li>
+    <li><strong>Radio:</strong> Sender nach Name, Land oder Genre suchen; es spielt weiter, wenn du die App verlässt.</li>
+  </ul>
+
+  <h3>Kinderprofile und iCloud</h3>
+  <p>Unter Einstellungen legst du Kinderprofile mit erlaubten Kategorien und täglichem Zeitlimit an. Auf iPhone,
+    iPad und Apple TV können Favoriten, „Weiterschauen“ und Radio-Favoriten über iCloud abgeglichen werden
+    (ein- und ausschalten unter Einstellungen &gt; Wiedergabe &amp; Sprache).</p>
+
+  <h3>Schnell-Codes</h3>
+  <ul>
+    <li>Unter Einstellungen &gt; Playlists kannst du für eine hinzugefügte Playlist einen 4-stelligen Schnell-Code speichern.</li>
+    <li>Bei der Anmeldung öffnet „Code“ diese gespeicherte Playlist wieder. Schnell-Codes bleiben nur auf deinem Gerät.</li>
+  </ul>
+  <h3>Häufige Fragen</h3>
+  <ul>
+    <li><strong>Ein Sender spielt nicht:</strong> Internetverbindung prüfen und ob der Sender bei deinem Dienst
+      anderswo läuft; manche Dienste erlauben nur einen Stream gleichzeitig.</li>
+    <li><strong>Das TV-Programm ist leer:</strong> Es kommt von deinem Dienst. Unter Einstellungen &gt; TV-Programm
+      kannst du es neu laden oder eine eigene XMLTV-Adresse eintragen.</li>
+    <li><strong>Jugendschutz-PIN:</strong> Standard ist 1234, ändern unter Einstellungen &gt; Jugendschutz.</li>
+  </ul>
+  <h3>Datenschutz</h3>
+  <p><a href="datenschutz.html">Datenschutzerklärung</a></p>
+
+  <h3>Kontakt</h3>
+  <p class="contact">E-Mail: <a href="mailto:contact@phaev.com">contact@phaev.com</a></p>
+  <p>Bitte nenne dein Gerät (z. B. iPhone, Apple TV, Mac) und die App-Version (Einstellungen &gt; Über).
+    Wir antworten meist innerhalb weniger Werktage.</p>
+</section>
+
+<section id="pt" lang="pt">
+  <h2>Português</h2>
+  <p>O LusoVision é um centro multimédia para a tua própria multimédia: os teus ficheiros, pastas de rede,
+    servidores multimédia (Plex, Jellyfin, Emby), rádio pela internet e serviços IPTV no formato Xtream Codes.
+    A app não contém canais, filmes nem séries próprios: adicionas fontes que já tens.</p>
+  <h3>Iniciar sessão</h3>
+  <ul>
+    <li>Abre o LusoVision, introduz o endereço do servidor, o utilizador e a palavra-passe do teu serviço e toca em «Entrar».</li>
+    <li>Recebes estes dados do teu serviço IPTV. Não podemos criar contas nem consultar dados de acesso.</li>
+  </ul>
+  <h3>Adicionar a tua multimédia</h3>
+  <ul>
+    <li>Abre a biblioteca e toca em "Adicionar multimédia".</li>
+    <li><strong>Ficheiros:</strong> escolhe ficheiros ou uma pasta no aparelho ou numa pen USB.</li>
+    <li><strong>Pasta de rede (SMB) ou WebDAV:</strong> indica o endereço do teu computador ou NAS e, se for
+      pedido, o nome de utilizador e a palavra-passe. Permite o acesso à rede local quando o aparelho pedir.</li>
+    <li><strong>Jellyfin ou Emby:</strong> indica o endereço do servidor e os teus dados de acesso.</li>
+    <li><strong>Plex:</strong> a app mostra um código; introduz-o em plex.tv/link e escolhe o teu servidor.</li>
+    <li><strong>Rádio:</strong> pesquisa estações por nome, país ou género; continua a tocar quando sais da app.</li>
+  </ul>
+
+  <h3>Perfis infantis e iCloud</h3>
+  <p>Nas Definições podes criar perfis infantis com categorias permitidas e um limite de tempo diário. No iPhone,
+    iPad e Apple TV, os favoritos, "Continuar a ver" e as rádios favoritas podem ser sincronizados pelo iCloud
+    (ativar ou desativar em Definições &gt; Reprodução e idioma).</p>
+
+  <h3>Códigos rápidos</h3>
+  <ul>
+    <li>Em Definições &gt; Listas podes guardar um código rápido de 4 dígitos para uma lista adicionada.</li>
+    <li>No início de sessão, «Código» abre de novo essa lista guardada. Os códigos rápidos ficam só no teu dispositivo.</li>
+  </ul>
+  <h3>Perguntas frequentes</h3>
+  <ul>
+    <li><strong>Um canal não reproduz:</strong> verifica a ligação à internet e se o canal funciona no teu serviço
+      noutro lado; alguns serviços só permitem um stream de cada vez.</li>
+    <li><strong>O guia de TV está vazio:</strong> vem do teu serviço. Em Definições &gt; Guia de TV podes atualizá-lo
+      ou indicar um endereço XMLTV próprio.</li>
+    <li><strong>PIN parental:</strong> o PIN predefinido é 1234; altera-o em Definições &gt; Controlo parental.</li>
+  </ul>
+  <h3>Privacidade</h3>
+  <p><a href="datenschutz.html">Política de privacidade</a></p>
+
+  <h3>Contacto</h3>
+  <p class="contact">E-mail: <a href="mailto:contact@phaev.com">contact@phaev.com</a></p>
+  <p>Indica o teu dispositivo (por exemplo iPhone, Apple TV, Mac) e a versão da app (Definições &gt; Sobre).
+    Normalmente respondemos em poucos dias úteis.</p>
+</section>
+</main>
+</body>
+</html>
